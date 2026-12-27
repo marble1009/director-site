@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://director.timstory.dpdns.org/sitemap.xml
